@@ -143,6 +143,7 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sabyg147/Leetcode-Progress/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/sabyg147/Leetcode-Progress/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/sabyg147/Leetcode-Progress/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/sabyg147/Leetcode-Progress/tree/master/0125-valid-palindrome) |
@@ -253,6 +254,7 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/sabyg147/Leetcode-Progress/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sabyg147/Leetcode-Progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sabyg147/Leetcode-Progress/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -286,6 +288,7 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 | ------- |
 | [0020-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0032-longest-valid-parentheses) |
 ## Database
 |  |
 | ------- |
@@ -314,6 +317,7 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/sabyg147/Leetcode-Progress/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sabyg147/Leetcode-Progress/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/sabyg147/Leetcode-Progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sabyg147/Leetcode-Progress/tree/master/0144-binary-tree-preorder-traversal) |
