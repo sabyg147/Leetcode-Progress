@@ -66,6 +66,7 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 | [0643-maximum-average-subarray-i](https://github.com/sabyg147/Leetcode-Progress/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/sabyg147/Leetcode-Progress/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/sabyg147/Leetcode-Progress/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/sabyg147/Leetcode-Progress/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sabyg147/Leetcode-Progress/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sabyg147/Leetcode-Progress/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/sabyg147/Leetcode-Progress/tree/master/0860-lemonade-change) |
@@ -323,6 +324,7 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 | [0144-binary-tree-preorder-traversal](https://github.com/sabyg147/Leetcode-Progress/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sabyg147/Leetcode-Progress/tree/master/0145-binary-tree-postorder-traversal) |
 | [0503-next-greater-element-ii](https://github.com/sabyg147/Leetcode-Progress/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/sabyg147/Leetcode-Progress/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sabyg147/Leetcode-Progress/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sabyg147/Leetcode-Progress/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/sabyg147/Leetcode-Progress/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
@@ -471,4 +473,8 @@ Every accepted LeetCode problem is automatically pushed here using **LeetHub v2*
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sabyg147/Leetcode-Progress/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/sabyg147/Leetcode-Progress/tree/master/0543-diameter-of-binary-tree) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/sabyg147/Leetcode-Progress/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
