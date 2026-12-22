@@ -23,6 +23,9 @@ public:
                 if(!st.empty() && st.top()>0){
                     if(st.top()==abs(ast[i]))
                         st.pop();
+                    else
+                        continue;
+                        
 
                 }
                 else
